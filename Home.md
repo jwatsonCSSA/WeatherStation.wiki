@@ -1,0 +1,5 @@
+Welcome to the WeatherStation wiki!  
+
+This is an application for setting up a personal weather station for tracking local data using an arduino board and sensors. The sensors will take in real-time weather data and report this data to an Excel spreadsheet. From there, the data will be read into a C# application where it will be used to update an online database. Web or mobile apps (another part of this project) will then pull data from this online database to inform users of their local weather data.  
+
+This project's GitHub wiki will feature documentation for how to setup your own personal arduino weather station using the code written here, an arduino board, and sensors which can be purchased through common vendors such as Amazon.com. This is an in-development project as of August 15th, 2016, so bear with us.
